@@ -14,9 +14,12 @@ export default function Nav() {
   const pathname = usePathname();
   const { user, signOut } = useSession();
 
-  const isActive = (name: "biblioteca" | "salon") => {
+  const isActive = (name: "inicio" | "biblioteca" | "salon") => {
+    if (name === "inicio") {
+      return pathname === "/";
+    }
     if (name === "biblioteca") {
-      return pathname === "/" || pathname.startsWith("/games/");
+      return pathname === "/games" || pathname.startsWith("/games/");
     }
     return pathname === "/hall-of-fame";
   };
@@ -33,7 +36,10 @@ export default function Nav() {
           </div>
         </Link>
         <div className="links">
-          <Link href="/" className={isActive("biblioteca") ? "active" : ""}>
+          <Link href="/" className={isActive("inicio") ? "active" : ""}>
+            Inicio
+          </Link>
+          <Link href="/games" className={isActive("biblioteca") ? "active" : ""}>
             Biblioteca
           </Link>
           <Link href="/hall-of-fame" className={isActive("salon") ? "active" : ""}>
@@ -64,7 +70,10 @@ export default function Nav() {
         <div className="pixel neon-cyan" style={{ fontSize: 11, marginBottom: 16 }}>
           MENÚ
         </div>
-        <Link href="/" className={isActive("biblioteca") ? "active" : ""} onClick={close}>
+        <Link href="/" className={isActive("inicio") ? "active" : ""} onClick={close}>
+          Inicio
+        </Link>
+        <Link href="/games" className={isActive("biblioteca") ? "active" : ""} onClick={close}>
           Biblioteca
         </Link>
         <Link href="/hall-of-fame" className={isActive("salon") ? "active" : ""} onClick={close}>
