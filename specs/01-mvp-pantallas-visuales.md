@@ -86,7 +86,6 @@ Ambos se leen/escriben desde un client component (p. ej. un hook `useSession` o 
 
 ## Criterios de aceptación
 
-
 - [x] `npm run dev` levanta la app sin errores y `/` muestra la biblioteca de juegos con búsqueda y filtro por categoría funcionando.
 - [x] Click en una tarjeta de juego navega a `/games/[id]` y muestra el detalle correcto con leaderboard.
 - [x] Botón "Jugar ahora" navega a `/games/[id]/play`, donde la puntuación sube automáticamente, el nivel avanza cada 2500 puntos, y pausa/reanudar funciona.
@@ -97,7 +96,6 @@ Ambos se leen/escriben desde un client component (p. ej. un hook `useSession` o 
 - [x] El menú móvil (hamburguesa) del Nav abre/cierra correctamente en viewport angosto.
 - [x] Ningún juego del catálogo tiene lógica jugable real — solo la simulación visual descrita.
 - [x] El look retro-neón (colores, fuentes pixel/mono, CRT, scanlines) coincide visualmente con `references/templates/Arcade Vault.html`.
-
 
 ## Decisiones tomadas y descartadas
 
