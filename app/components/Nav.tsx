@@ -14,12 +14,15 @@ export default function Nav() {
   const pathname = usePathname();
   const { user, signOut } = useSession();
 
-  const isActive = (name: "inicio" | "biblioteca" | "salon") => {
+  const isActive = (name: "inicio" | "biblioteca" | "salon" | "acerca") => {
     if (name === "inicio") {
       return pathname === "/";
     }
     if (name === "biblioteca") {
       return pathname === "/games" || pathname.startsWith("/games/");
+    }
+    if (name === "acerca") {
+      return pathname === "/about";
     }
     return pathname === "/hall-of-fame";
   };
@@ -44,6 +47,9 @@ export default function Nav() {
           </Link>
           <Link href="/hall-of-fame" className={isActive("salon") ? "active" : ""}>
             Salón de la Fama
+          </Link>
+          <Link href="/about" className={isActive("acerca") ? "active" : ""}>
+            Acerca de
           </Link>
         </div>
         <div className="spacer"></div>
@@ -78,6 +84,9 @@ export default function Nav() {
         </Link>
         <Link href="/hall-of-fame" className={isActive("salon") ? "active" : ""} onClick={close}>
           Salón de la Fama
+        </Link>
+        <Link href="/about" className={isActive("acerca") ? "active" : ""} onClick={close}>
+          Acerca de
         </Link>
         {user ? (
           <a
