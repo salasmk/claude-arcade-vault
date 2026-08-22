@@ -1,6 +1,6 @@
 # 01 — MVP Pantallas Visuales
 
-**Estado:** Approved
+**Estado:** Implemented
 **Depende de:** —
 **Fecha:** 2026-08-22
 
@@ -86,16 +86,16 @@ Ambos se leen/escriben desde un client component (p. ej. un hook `useSession` o 
 
 ## Criterios de aceptación
 
-- [ ] `npm run dev` levanta la app sin errores y `/` muestra la biblioteca de juegos con búsqueda y filtro por categoría funcionando.
-- [ ] Click en una tarjeta de juego navega a `/games/[id]` y muestra el detalle correcto con leaderboard.
-- [ ] Botón "Jugar ahora" navega a `/games/[id]/play`, donde la puntuación sube automáticamente, el nivel avanza cada 2500 puntos, y pausa/reanudar funciona.
-- [ ] Botón "FIN" en el reproductor abre el modal de game over; guardar la puntuación la persiste en `localStorage["av_scores"]` y muestra el estado "guardado".
-- [ ] `/login` permite iniciar sesión con cualquier usuario/contraseña, crear cuenta, o entrar como invitado; el nombre de usuario aparece en el Nav tras iniciar sesión y persiste tras recargar la página.
-- [ ] Cerrar sesión desde el Nav borra `localStorage["av_user"]` y el Nav vuelve a mostrar "Iniciar Sesión".
-- [ ] `/hall-of-fame` muestra podio y tabla por cada juego (tabs), y si hay sesión activa muestra la fila "tu mejor marca".
-- [ ] El menú móvil (hamburguesa) del Nav abre/cierra correctamente en viewport angosto.
-- [ ] Ningún juego del catálogo tiene lógica jugable real — solo la simulación visual descrita.
-- [ ] El look retro-neón (colores, fuentes pixel/mono, CRT, scanlines) coincide visualmente con `references/templates/Arcade Vault.html`.
+- [x] `npm run dev` levanta la app sin errores y `/` muestra la biblioteca de juegos con búsqueda y filtro por categoría funcionando.
+- [x] Click en una tarjeta de juego navega a `/games/[id]` y muestra el detalle correcto con leaderboard.
+- [x] Botón "Jugar ahora" navega a `/games/[id]/play`, donde la puntuación sube automáticamente, el nivel avanza cada 2500 puntos, y pausa/reanudar funciona.
+- [x] Botón "FIN" en el reproductor abre el modal de game over; guardar la puntuación la persiste en `localStorage["av_scores"]` y muestra el estado "guardado".
+- [x] `/login` permite iniciar sesión con cualquier usuario/contraseña, crear cuenta, o entrar como invitado; el nombre de usuario aparece en el Nav tras iniciar sesión y persiste tras recargar la página.
+- [x] Cerrar sesión desde el Nav borra `localStorage["av_user"]` y el Nav vuelve a mostrar "Iniciar Sesión".
+- [x] `/hall-of-fame` muestra podio y tabla por cada juego (tabs), y si hay sesión activa muestra la fila "tu mejor marca".
+- [x] El menú móvil (hamburguesa) del Nav abre/cierra correctamente en viewport angosto.
+- [x] Ningún juego del catálogo tiene lógica jugable real — solo la simulación visual descrita.
+- [x] El look retro-neón (colores, fuentes pixel/mono, CRT, scanlines) coincide visualmente con `references/templates/Arcade Vault.html`.
 
 ## Decisiones tomadas y descartadas
 
